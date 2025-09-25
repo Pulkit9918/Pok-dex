@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Pokedex",
+  "description": "A modern Pokedex application that uses the Gemini API to generate creative descriptions for each Pokemon. Browse through different generations and discover detailed information about your favorite Pokemon.",
+  "requestFramePermissions": []
+}
